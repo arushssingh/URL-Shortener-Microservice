@@ -45,8 +45,8 @@ url-shortener-microservice/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/A2305322041.git
-cd A2305322041/url-shortener-microservice
+git clone https://github.com/<your-username>/.git
+cd url-shortener-microservice
 ```
 
 ### 2. Install dependencies
