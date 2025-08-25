@@ -1,0 +1,12 @@
+2025-08-05T05:51:28.033Z | GET / | Status: 404 | Time: 18ms
+2025-08-05T05:51:28.269Z | GET / | Status: 404 | Time: 1ms
+2025-08-05T05:55:32.965Z | GET / | Status: 200 | Time: 14ms
+2025-08-05T06:08:34.921Z | GET / | Status: 200 | Time: 10ms
+2025-08-05T06:09:05.345Z | POST /shorturls | Status: 500 | Time: 7ms
+2025-08-05T06:09:15.440Z | GET / | Status: 200 | Time: 0ms
+2025-08-05T06:09:22.219Z | POST /shorturls | Status: 500 | Time: 2ms
+2025-08-05T06:09:22.957Z | POST /shorturls | Status: 500 | Time: 1ms
+2025-08-05T06:13:57.311Z | POST /shorturls | Status: 201 | Time: 201ms
+2025-08-05T06:14:37.601Z | GET /abcd1 | Status: 302 | Time: 906ms
+2025-08-05T06:15:06.664Z | GET /shorturls/abcd1 | Status: 200 | Time: 142ms
+2025-08-05T06:16:49.388Z | GET /abcd1 | Status: 302 | Time: 1210ms
